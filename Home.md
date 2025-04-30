@@ -1,6 +1,4 @@
 Welcome to the isgetching wiki!
 
 
-`
-<input type="button" value="like"/>
-`
+[Try google](google.com)
